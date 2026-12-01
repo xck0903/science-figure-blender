@@ -1,10 +1,22 @@
 # Science Figure Blender
 
-[简体中文](README.zh-CN.md) · [Download the skill ZIP](https://github.com/xck0903/science-figure-blender/releases/latest) · [Report an issue](https://github.com/xck0903/science-figure-blender/issues)
+[简体中文](README.zh-CN.md) · [Install in Codex](#install-in-codex) · [Download the skill ZIP](https://github.com/xck0903/science-figure-blender/releases/latest) · [Report an issue](https://github.com/xck0903/science-figure-blender/issues)
 
 A Codex skill for turning research sketches, reference images, photos, and measured structures into editable scientific diagrams and Blender scenes. It works with biological illustrations, fibers and soft materials, mechanisms, experimental apparatus, sample-transfer systems, and cutaways or exploded views of physical objects.
 
-![Two camera views of each starter study, showing woven fibers, gel droplets on a flexible film, a transfer apparatus, and a layered interface](docs/starter-studies.png)
+## Selected work
+
+![Exploded equipment assembly showing brushed-metal plates, a translucent membrane, and textured porous layers](docs/showcase/exploded-assembly.webp)
+
+**Exploded assembly** · Machined hardware, porous layers, and a translucent membrane.
+
+| Single particle | Woven fibers |
+| --- | --- |
+| ![An individual faceted particle made of densely packed colored spheres](docs/showcase/particle.webp) | ![Blue and tan fibers alternating above and below one another](docs/showcase/woven-fibers.webp) |
+
+| Soft film and droplets | Layered interface |
+| --- | --- |
+| ![Translucent green droplets resting on a gently curved blue film](docs/showcase/soft-film.webp) | ![A granular gray layer meeting a clear blue substrate](docs/showcase/layered-interface.webp) |
 
 ## Install in Codex
 
@@ -54,4 +66,4 @@ Each study creates a `.blend` with two orthographic cameras. `--render` adds two
 
 When filing an issue, include the figure type, Blender version, command, and any error or screenshot you can share.
 
-The code, documentation, and bundled starter previews are available under the [MIT License](LICENSE).
+The skill code and written documentation are available under the [MIT License](LICENSE). [Gallery artwork notice](docs/showcase/NOTICE.md).

@@ -1,10 +1,22 @@
 # Science Figure Blender
 
-[English](README.md) · [下载 Skill ZIP](https://github.com/xck0903/science-figure-blender/releases/latest) · [反馈问题](https://github.com/xck0903/science-figure-blender/issues)
+[English](README.md) · [安装](#安装) · [下载 Skill ZIP](https://github.com/xck0903/science-figure-blender/releases/latest) · [反馈问题](https://github.com/xck0903/science-figure-blender/issues)
 
 这是一个 Codex Skill，用来把文字、草图、照片和实测结构做成可编辑的科研示意图或 Blender 场景。适合生物与多尺度图、纤维和软物质、正在运行的实验器件、转移装置，以及家具、产品的剖面或拆解图。
 
-![四种 Blender 起步场景，每种有两个视角](docs/starter-studies.png)
+## 作品精选
+
+![器件爆炸图，依次展示机加工极板、纤维多孔层和透明膜](docs/showcase/exploded-assembly.webp)
+
+**器件爆炸图** · 展示机加工金属、纤维多孔层和透明膜的材质。
+
+| 单颗粒 | 编织纤维 |
+| --- | --- |
+| ![由彩色原子球紧密排列而成的单颗粒](docs/showcase/particle.webp) | ![两组纤维上下交错](docs/showcase/woven-fibers.webp) |
+
+| 柔膜与凝胶滴 | 颗粒层与透明基底 |
+| --- | --- |
+| ![柔软蓝色薄膜上的半透明凝胶滴](docs/showcase/soft-film.webp) | ![灰色颗粒层贴合在冰蓝透明基底上](docs/showcase/layered-interface.webp) |
 
 ## 安装
 
@@ -41,4 +53,4 @@ blender --background --factory-startup --python-exit-code 1 --python scripts/sce
 
 每种示例都有两个正交相机。`--render` 会额外输出两张 PNG。请为每次试跑选一个新目录。示例采用任意单位，已在 Blender 5.1.2 实跑。
 
-代码、文档和示例预览采用 [MIT 许可](LICENSE)。反馈问题时，可以附图的类型、Blender 版本、命令和可以公开的截图。
+Skill 代码和文字文档采用 [MIT 许可](LICENSE)。[作品图片版权说明](docs/showcase/NOTICE.md)。反馈问题时，可以附图的类型、Blender 版本、命令和可以公开的截图。
