@@ -1,0 +1,4 @@
+interface:
+  display_name: "Science Figure Blender"
+  short_description: "Design editable scientific diagrams and Blender scenes"
+  default_prompt: "Use $science-figure-blender to plan my scientific figure. Ask me about the brief before looking for visual references."
